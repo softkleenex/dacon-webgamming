@@ -2,12 +2,34 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>dacon-webgamming</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Just One Click</title>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <canvas id="gameCanvas"></canvas>
+      
+      <div id="scoreContainer">
+        <div>SCORE: <span id="scoreVal">0</span></div>
+        <div id="comboContainer">COMBO <span id="comboVal">0</span>x!</div>
+      </div>
+      
+      <div id="ui">
+        <h1 id="title">JUST ONE CLICK</h1>
+        <p id="subtitle">Defeat the Boss with One Button</p>
+        <p id="instruction">Press SPACE or CLICK to Start</p>
+      </div>
+
+      <div id="hpContainer">
+        <div id="bossHpBar"><div id="bossHpFill"></div></div>
+        <div id="playerHpBar">
+          <div class="heart active"></div>
+          <div class="heart active"></div>
+          <div class="heart active"></div>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
