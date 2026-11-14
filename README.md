@@ -30,6 +30,6 @@ npm run build
 
 ## Blog
 
-- Blog note: [Dacon Web Minigame Hackathon](https://softkleenex.github.io/coding_training/dacon/dacon-webgamming)
+- Blog note: [Dacon Web Minigame Hackathon](https://softkleenex.github.io/posts/dacon-webgamming/)
 
 <!-- BLOG-URL:END -->
